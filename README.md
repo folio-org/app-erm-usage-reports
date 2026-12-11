@@ -1,15 +1,15 @@
-# app-__APPNAME__
+# app-erm-usage-reports
 
-__APP_DESCRIPTION__
+Application descriptor repository for app-erm-usage-reports.
 
 ## Modules
 
-| Module name       |
-|:------------------|
-| `mod-__APPNAME__` |
+| Module name          |
+|:---------------------|
+| `mod-eusage-reports` |
 
 ## UI Modules
 
-| Module name         |
-|:--------------------|
-| `folio___APPNAME__` |
+| Module name                   |
+|:------------------------------|
+| `folio_plugin-eusage-reports` |
