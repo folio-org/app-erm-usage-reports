@@ -4,22 +4,32 @@
   "description": "${project.description}",
   "dependencies": [
     {
-      "name": "__DEPENDENCY_APP_NAME__",
-      "version": "__^SEMVER__",
+      "name": "app-erm-usage",
+      "version": "^4.0.0",
+      "preRelease": "false"
+    },
+    {
+      "name": "app-agreements",
+      "version": "^1.0.0",
+      "preRelease": "false"
+    },
+    {
+      "name": "app-acquisitions",
+      "version": "^2.0.0",
       "preRelease": "false"
     }
   ],
   "modules": [
     {
-      "name": "__MODULE_NAME__",
-      "version": "__^SEMVER__",
+      "name": "mod-eusage-reports",
+      "version": "latest",
       "preRelease": "false"
     }
   ],
   "uiModules": [
     {
-      "name": "__UI_MODULE_NAME__",
-      "version": "__^SEMVER__",
+      "name": "folio_plugin-eusage-reports",
+      "version": "latest",
       "preRelease": "false"
     }
   ]

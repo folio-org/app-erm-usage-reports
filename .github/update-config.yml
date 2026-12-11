@@ -6,7 +6,8 @@ update_config:
   pr_reviewers:
     - folio-org/kitfox
     - folio-org/fse-platform
-    - folio-org/__TEAM_NAME__
+    - folio-org/odin
+    - folio-org/leipzig
 
   ruleset:
     enabled: true
